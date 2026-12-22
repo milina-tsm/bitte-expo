@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitte Expo West 2027</title>
+<meta name="claude:search" content="An operations hub for a trade show booth at Natural Products Expo West 2027 in Anaheim. Visitors see a countdown, a drawn top view of the 10x10 corner booth, open decisions, the full deadline timeline, tickable checklists, team roster, sample plan, booth and shipping rules, contacts and links. Deep green and coral, like an event microsite or project command center.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1613);--ink:light-dark(#10231d,#e9f1ed);--mute:light-dark(#4d6159,#9db1a8);--deep:#0f3b2e;--deep2:#164d3c;--lime:#c9e86a;--coral:#ff5a36;--panel:light-dark(#f1f6f3,#13221d);--line:light-dark(#d9e4de,#24362f);--red:#e3412b;--blue:#2f6fde;--purple:#8a4fd8;--green:#2f9a5c;--orange:#f08a1c;--brown:#8b5a3c;--grey:#7b8783}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}
+.band{padding-block:clamp(32px,4.5vw,68px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+nav.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;border-bottom:1px solid #ffffff1f}
+nav.top .in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:8px max(5vw,16px)}
+nav.top .brand{font-weight:800;font-size:18px;white-space:nowrap;text-decoration:none}
+nav.top .brand b{color:var(--lime)}
+nav.top .scroll{display:flex;gap:2px;flex:1;scrollbar-width:none}
+nav.top .scroll a{padding:10px 11px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14.5px;color:#d5e6de;white-space:nowrap}
+nav.top .scroll a:hover,nav.top .scroll a.on{background:#ffffff1a;color:#fff}
+.srch{position:relative;flex:none}
+.srch input{width:190px;height:40px;border-radius:999px;border:1px solid #ffffff33;background:#ffffff12;color:#fff;padding:0 14px 0 36px;font-size:16px}
+.srch input::placeholder{color:#b8cfc5}
+.srch svg{position:absolute;left:12px;top:12px}
+@media(max-width:900px){.srch input{width:130px}}
+@media(max-width:560px){nav.top .in{flex-wrap:wrap;gap:6px}.srch{order:2;flex:1}.srch input{width:100%}nav.top .scroll{order:3;flex-basis:100%}}
+#hits{display:none;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);font-size:14px;color:#d5e6de}
+</style>
+<nav class="top" aria-label="Sections">
+  <div class="in">
+    <a class="brand" href="#top">Bitte <b>×</b> Expo West</a>
+    <div class="scroll" id="navl">
+      <a href="#decisions">Decisions</a><a href="#timeline">Timeline</a><a href="#paperwork">Paperwork</a><a href="#team">Team</a><a href="#samples">Samples</a><a href="#booth">Booth</a><a href="#shipping">Shipping</a><a href="#onsite">On site</a><a href="#tasks">Tasks</a><a href="#notes">Call notes</a>
+    </div>
+    <label class="srch"><span hidden>Search the page</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#b8cfc5" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" placeholder="Search everything" autocomplete="off">
+    </label>
+  </div>
+  <div id="hits"></div>
+</nav>
+
+<style>
+#top{background:var(--deep);color:#fff;padding-top:clamp(28px,4vw,56px)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.kick{color:var(--lime);font-weight:700;font-size:15px;margin-bottom:12px}
+#top h1{font-size:clamp(38px,5.4vw,60px);font-weight:800;letter-spacing:-.02em}
+.lede{color:#cfe2d9;font-size:17px;max-width:60ch;margin:16px 0 24px}
+.cd{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.cd div{background:#ffffff12;border:1px solid #ffffff22;border-radius:14px;padding:10px 14px;min-width:84px}
+.cd b{display:block;font-size:30px;font-weight:800;line-height:1}
+.cd span{font-size:13px;color:#b8cfc5}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;font-size:15px;color:#e5f0ea}
+.facts dt{color:#9fbfb2;font-size:13px;font-weight:600}
+.facts dd{margin:0}
+.facts a{color:var(--lime)}
+.prog{margin-top:22px;background:#ffffff1a;border-radius:999px;height:10px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--lime);width:0}
+.progl{font-size:14px;color:#cfe2d9;margin-top:8px}
+.boothfig{background:#0b2e24;border-radius:22px;padding:14px;border:1px solid #ffffff1a}
+.boothfig svg{width:100%;height:auto;display:block}
+.boothfig figcaption{font-size:13px;color:#9fbfb2;padding:8px 4px 0}
+</style>
+<header id="top" class="band">
+  <div class="wrap hero">
+    <div>
+      <div class="kick">Natural Products Expo West · Anaheim · Mar 2–5, 2027</div>
+      <h1>Booth #4080 is in progress — the team list is the blocker</h1>
+      <p class="lede">Everything for Bitte's 10×10 corner booth in Hall D, Supplements: what's decided, what's open, every deadline from now to pack-out, and who to call.</p>
+      <div class="cd" id="cd" aria-label="Countdown to show opening">
+        <div><b id="cdD">–</b><span>days</span></div><div><b id="cdH">–</b><span>hours</span></div><div><b id="cdN">–</b><span>to next deadline</span></div>
+      </div>
+      <dl class="facts">
+        <div><dt>Venue</dt><dd>Anaheim Convention Center, 1850 S. West St., Anaheim, CA 92802</dd></div>
+        <div><dt>Booth</dt><dd>#4080 · 10×10 corner · Hall D, Supplements · back of hall (<a href="https://exhibitor.expowest.com/ew27/Public/eventmap.aspx">floorplan</a>)</dd></div>
+        <div><dt>Floor hours</dt><dd>Wed Mar 3, 10–6 · Thu Mar 4, 9–6 (9–10 buyers only) · Fri Mar 5, 10–2</dd></div>
+        <div><dt>Setup</dt><dd>Sat Feb 27 – Tue Mar 2, plus Wed Mar 3, 7–9 AM. Exhibitors enter from 7 AM daily</dd></div>
+        <div><dt>Owner</dt><dd>Mariia Ilina · Status: in progress</dd></div>
+        <div><dt>Next</dt><dd id="nextTxt">–</dd></div>
+      </dl>
+      <div class="prog" aria-hidden="true"><i id="pAll"></i></div>
+      <div class="progl" id="pAllL">–</div>
+    </div>
+    <figure class="boothfig" style="margin:0">
+      <svg viewBox="0 0 560 470" role="img" aria-label="Top view of the planned 10 by 10 corner booth layout">
+        <defs>
+          <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ff5a3614"/><line x1="0" y1="0" x2="0" y2="8" stroke="#ff5a3655" stroke-width="2"/></pattern>
+          <linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d5a47"/><stop offset="1" stop-color="#164a3a"/></linearGradient>
+        </defs>
+        <!-- aisles -->
+        <rect x="0" y="420" width="560" height="50" fill="#0f3b2e"/>
+        <rect x="470" y="0" width="90" height="470" fill="#0f3b2e"/>
+        <text x="235" y="452" fill="#9fbfb2" font-size="14" font-weight="700" text-anchor="middle">AISLE · front</text>
+        <text x="515" y="210" fill="#9fbfb2" font-size="14" font-weight="700" text-anchor="middle" transform="rotate(90 515 210)">AISLE · open corner side</text>
+        <!-- floor 10x10 => 380px -->
+        <rect x="70" y="30" width="390" height="390" fill="url(#fl)" rx="4"/>
+        <rect x="70" y="225" width="390" height="195" fill="url(#hatch)"/>
+        <text x="448" y="244" fill="#ffb59f" font-size="12.5" font-weight="600" text-anchor="end">Front 5 ft · nothing over 4 ft tall</text>
+        <!-- back drape / backwall -->
+        <rect x="70" y="20" width="390" height="10" fill="#d5e6de"/>
+        <rect x="76" y="30" width="312" height="16" rx="3" fill="#c9e86a"/>
+        <text x="232" y="66" fill="#e9f1ed" font-size="13" font-weight="700" text-anchor="middle">Backwall 8×8 ft (reuse or redesign)</text>
+        <!-- side drape -->
+        <rect x="60" y="20" width="10" height="400" fill="#d5e6de"/>
+        <text x="50" y="230" fill="#9fbfb2" font-size="12" text-anchor="middle" transform="rotate(-90 50 230)">3 ft side drape · neighbour · no logo</text>
+        <!-- shelf tower -->
+        <rect x="96" y="82" width="70" height="70" rx="6" fill="#ff5a36"/><rect x="96" y="82" width="70" height="12" rx="4" fill="#ff8a6c"/>
+        <text x="131" y="174" fill="#e9f1ed" font-size="13" font-weight="700" text-anchor="middle">Shelf tower</text>
+        <text x="131" y="190" fill="#9fbfb2" font-size="12" text-anchor="middle">new 4-flavour sleeve</text>
+        <!-- high-top + stools -->
+        <circle cx="330" cy="140" r="34" fill="#f4f7f5"/><circle cx="330" cy="140" r="34" fill="none" stroke="#c8d6cf" stroke-width="3"/>
+        <circle cx="280" cy="118" r="12" fill="#e9f1ed"/><circle cx="380" cy="118" r="12" fill="#e9f1ed"/><circle cx="330" cy="196" r="12" fill="#e9f1ed"/>
+        <text x="330" y="232" fill="#e9f1ed" font-size="13" font-weight="700" text-anchor="middle">Buyer meetings</text>
+        <text x="330" y="146" fill="#0f3b2e" font-size="11.5" font-weight="700" text-anchor="middle">high-top</text>
+        <!-- sampling station -->
+        <rect x="120" y="318" width="230" height="44" rx="6" fill="#c97b52"/><rect x="120" y="318" width="230" height="10" rx="4" fill="#dd9670"/>
+        <text x="235" y="346" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">Sampling station</text>
+        <text x="235" y="384" fill="#ffd2c2" font-size="12" text-anchor="middle">counter or 6 ft table? ≥3 ft inside booth</text>
+        <!-- cooler -->
+        <rect x="380" y="300" width="56" height="40" rx="6" fill="none" stroke="#c9e86a" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="408" y="324" fill="#c9e86a" font-size="11.5" font-weight="700" text-anchor="middle">cooler?</text>
+        <!-- sampler stool -->
+        <circle cx="96" cy="300" r="10" fill="#e9f1ed"/>
+        <text x="96" y="282" fill="#9fbfb2" font-size="11" text-anchor="middle">sampler</text>
+        <!-- power -->
+        <circle cx="440" cy="52" r="7" fill="#ffd23f"/><text x="430" y="76" fill="#ffd23f" font-size="11.5" text-anchor="end">outlet</text>
+        <text x="265" y="14" fill="#9fbfb2" font-size="11.5" text-anchor="middle">8 ft back drape · max height 8 ft 3 in · ~12 in free at rear</text>
+      </svg>
+      <figcaption>Planned layout from the Notion page and Jay's call. Dashed and "?" items are still undecided.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<style>
+.dec{background:var(--coral);color:#1b0a05}
+.dec .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:22px}
+.dcard{background:#fff;color:#1b1310;border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.dcard h3{font-size:18px}
+.dcard p{margin:0;font-size:15.5px;color:#4a3a34}
+.own{margin-top:auto;font-size:13.5px;font-weight:700;color:#b43519}
+.sub{font-size:17px;max-width:70ch;margin-top:10px}
+</style>
+<section id="decisions" class="band dec">
+  <div class="wrap">
+    <h2>Seven decisions still open</h2>
+    <p class="sub">Badges, t-shirts, hotels and the booth mockup all wait on these. Two sit with Anton; the rest need Collin or GES to confirm a rule.</p>
+    <div class="grid" id="decGrid"></div>
+  </div>
+</section>
+
+<style>
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.sh p{margin:8px 0 0;color:var(--mute);max-width:68ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.tl{position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:3px;background:var(--line);border-radius:3px}
+.tg{font-weight:800;font-size:15px;color:var(--mute);margin:22px 0 8px}
+.tg:first-child{margin-top:0}
+.tr{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.tr::before{content:"";position:absolute;left:-24px;top:16px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:3px solid var(--deep2)}
+.tr.past{color:var(--mute)}.tr.past::before{background:var(--line);border-color:var(--line)}
+.tr.done::before{background:var(--green);border-color:var(--green)}
+.tr.soon::before{background:var(--coral);border-color:var(--coral)}
+.tr .d{font-weight:700;font-variant-numeric:tabular-nums}
+.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.tag.done{background:#2f9a5c22;color:var(--green)}.tag.soon{background:#ff5a3622;color:#d23e1d}.tag.late{background:#e3412b22;color:var(--red)}.tag.up{background:var(--panel);color:var(--mute)}
+@media(max-width:600px){.tr{grid-template-columns:minmax(0,1fr) auto}.tr .d{grid-column:1/-1}}
+</style>
+<section id="timeline" class="band">
+  <div class="wrap">
+    <div class="sh">
+      <div><h2>Timeline to pack-out</h2><p>Every dated step from the Notion page. GES discount orders and payment on Feb 9 is the biggest single cut-off; everything must leave the hall by Mar 8, 5 PM.</p></div>
+      <div class="chips" role="group" aria-label="Filter timeline">
+        <button class="chip" data-tf="all" aria-pressed="true">All</button>
+        <button class="chip" data-tf="open" aria-pressed="false">Still to do</button>
+        <button class="chip" data-tf="week" aria-pressed="false">Show week</button>
+      </div>
+    </div>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--panel)}
+.cat{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--mute);margin-bottom:10px}
+.cat i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px}
+.alt .card{background:var(--bg)}
+.card+.card{margin-top:14px}
+.card h3{margin-bottom:10px}
+.ckh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.ckh small{color:var(--mute);font-weight:600;font-size:14px}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:10px}
+.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+ul.ck{list-style:none;margin:0;padding:0}
+ul.ck li label{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;min-height:44px;cursor:pointer;border-radius:8px}
+ul.ck li label:hover{background:var(--panel)}
+ul.ck input{appearance:none;flex:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--mute);border-radius:6px;display:grid;place-content:center;cursor:pointer;background:var(--bg)}
+ul.ck input:checked{background:var(--green);border-color:var(--green)}
+ul.ck input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+ul.ck input:checked+span{color:var(--mute);text-decoration:line-through;text-decoration-color:#7b878388}
+.due{font-size:13px;font-weight:700;color:var(--coral);white-space:nowrap;margin-left:6px}
+.warn{color:#c2410c;font-weight:700}
+.fact{border-radius:18px;padding:20px;background:var(--deep);color:#e5f0ea}
+.fact h3{color:#fff;margin-bottom:8px}
+.fact p{margin:6px 0 0}
+.fact a{color:var(--lime)}
+.fact ul{margin:8px 0 0;padding-left:20px}.fact li{margin:4px 0}
+.big{font-size:clamp(30px,4vw,44px);font-weight:800;line-height:1;color:var(--lime)}
+.lk{display:flex;flex-wrap:wrap;gap:8px}
+.lk a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.lk a:hover{border-color:var(--deep2)}
+.lk a::after{content:"↗";margin-left:8px;color:var(--mute)}
+.tasks{display:flex;flex-direction:column;gap:6px}
+.task{display:flex;gap:10px;align-items:center;font-size:15px;padding:6px 0}
+.task .no{font-weight:800;font-variant-numeric:tabular-nums;color:var(--mute);width:24px}
+.mk{width:10px;height:10px;border-radius:50%;flex:none;background:var(--line)}
+.mk.r{background:var(--red)}.mk.b{background:var(--blue)}.mk.d{background:var(--green)}
+</style>
+<section id="paperwork" class="band alt">
+  <div class="wrap">
+    <div class="cat"><i style="background:var(--blue)"></i>Paperwork &amp; forms</div>
+    <div class="sh"><div><h2>Forms: the hard ones are done</h2><p>Booth paid, COI issued, card authorised, booth approval submitted. What's left is Beacon, on-site contacts and the Feb 9 GES forms.</p></div></div>
+    <div class="cols">
+      <div class="card" data-ck="paper"></div>
+      <div>
+        <div class="fact"><h3>Insurance certificate</h3><div class="big">No. 6365846</div><p>Valid Feb 27 – Mar 7, 2027 · liability $1M / $2M. All 7 required additional insureds listed. File: Bitte_EXPO_WEST_2027_COI.pdf (in Notion). Pack a printed copy for the booth.</p></div>
+        <div class="card"><h3>NEXTY Awards</h3><p style="margin:0">Entries: Gut+Calm and Immune+Energy. Samples delivered Dec 8.</p><p class="warn" style="margin:8px 0 0">⚠ Finalists: Feb 2 per the EXPO WEST page, but the NEXTY task found no published date.</p></div>
+        <div class="card"><h3>Forms &amp; portals</h3><div class="lk">
+          <a href="https://informa-clientservices.jotform.com/form/NPEW-Booth-Approval">Booth Approval Form</a>
+          <a href="https://ordering.ges.com/022601903/contactform">Show Site Contact Form</a>
+          <a href="https://ordering.ges.com/022601903/freightQuestionnaire">Freight Questionnaire</a>
+          <a href="https://ordering.ges.com/022601903/electricallayout">Electrical layout</a>
+          <a href="https://ordering.ges.com/022601903/welcome1">GES kit</a>
+        </div></div>
+        <div class="card"><h3>Linked tasks</h3><div class="tasks" data-tk="paper"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:700;padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.st{font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.st.ok{background:#2f9a5c22;color:var(--green)}.st.vi{background:#f08a1c22;color:#b45f08}.st.tc{background:var(--panel);color:var(--mute)}
+.gaps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:18px}
+.gap{border-left:4px solid var(--coral);background:var(--bg);border-radius:4px 14px 14px 4px;padding:14px 16px;font-size:15px}
+</style>
+<section id="team" class="band">
+  <div class="wrap">
+    <div class="cat"><i style="background:var(--purple)"></i>Team</div>
+    <div class="sh"><div><h2>Only Jay and Loren are confirmed</h2><p>Three visas pending, Anton and Ivan unconfirmed. Badges must be assigned by Fri Jan 1 — extra badges jump from $795 to $895 after that.</p></div></div>
+    <div class="tw"><table class="stack" id="teamT"><thead><tr><th>Who</th><th>Role</th><th>Status</th><th>Badge</th><th>T-shirt</th><th>Hotel</th><th>Flight</th></tr></thead><tbody></tbody></table></div>
+    <h3 style="margin-top:28px" class="warn">Coverage gaps</h3>
+    <div class="gaps">
+      <div class="gap">Loren lands Tuesday evening, so on setup day the only confirmed person is Jay.</div>
+      <div class="gap">Loren leaves for LAX Friday afternoon, so Jay needs help with pack-out.</div>
+      <div class="gap">One person can't cover a full day: California requires meal and rest breaks, and the booth must stay staffed.</div>
+      <div class="gap">The earlier plan had Mariia sharing the promoter's room. Loren's booking is for 1 adult, so Mariia needs a separate room.</div>
+    </div>
+    <div class="cols" style="margin-top:26px">
+      <div class="card" data-ck="team"></div>
+      <div>
+        <div class="card"><h3>Links</h3><div class="lk"><a href="http://staplespromo.com/">T-shirt supplier: staplespromo.com</a></div>
+        <p style="margin:12px 0 0;font-size:15px;color:var(--mute)">T-shirt designs live in Drive and Loren's flight + hotel PDFs in task 04 — both linked from the Notion page. Official housing: onPeak, npewesthousing@onpeaksupport.com</p></div>
+        <div class="card"><h3>Linked tasks</h3><div class="tasks" data-tk="team"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sbars{display:flex;flex-direction:column;gap:12px;margin:6px 0 4px}
+.sb{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:12px;align-items:center;font-size:15px}
+.sb .t{height:26px;background:var(--line);border-radius:8px;overflow:hidden}
+.sb .t i{display:block;height:100%;border-radius:8px}
+.sb b{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.sb{grid-template-columns:minmax(0,1fr) 60px}.sb .t{grid-column:1/-1;grid-row:2}}
+.rules{columns:2 260px;column-gap:28px;margin:0;padding-left:20px}
+.rules li{margin:0 0 8px;break-inside:avoid}
+.num td:not(:first-child),.num th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.num tfoot td{font-weight:800;border-top:2px solid var(--line)}
+</style>
+<section id="samples" class="band alt">
+  <div class="wrap">
+    <div class="cat"><i style="background:var(--green)"></i>Samples</div>
+    <div class="sh"><div><h2>One pallet: 5,184 shots, Gut+Calm leads</h2><p>The pallet total is decided; the split and bottle count are recommendations awaiting Anton's sign-off (Jay prefers Gut+Calm at 2×). In 2026 we brought 2,000 shots and ran out. This replaces the 6,000 shots / 144 bottles on the EXPO WEST page.</p></div></div>
+    <div class="cols">
+      <div>
+        <div class="card"><h3>2 oz shots by flavour</h3><div class="sbars" id="sbars"></div></div>
+        <div class="card"><div class="tw" style="border:0"><table class="num"><thead><tr><th>Flavour</th><th>2 oz shots</th><th>Cases (36)</th><th>16 oz bottles</th><th>Cases (6)</th></tr></thead><tbody id="sampT"></tbody><tfoot><tr><td>Total</td><td>5,184</td><td>144</td><td>54</td><td>9</td></tr></tfoot></table></div></div>
+        <div class="fact" style="margin-top:14px"><h3>Sampling rules</h3><ul class="rules" id="sRules"></ul><p style="font-size:14px;color:#9fbfb2">Source: GES kit and organiser forms. <a href="https://ubmamg.formstack.com/forms/food_safety_sampling_regulations_25_copy">Food Safety &amp; Sampling Regulations</a></p></div>
+      </div>
+      <div>
+        <div class="card" data-ck="product"></div>
+        <div class="card" data-ck="tools"></div>
+        <div class="card" data-ck="health"></div>
+        <div class="card"><h3>Linked tasks</h3><div class="tasks" data-tk="samples"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px;margin-bottom:20px}
+.inc div{border-radius:16px;padding:16px;background:var(--panel)}
+.inc b{display:block;font-size:24px;font-weight:800;line-height:1.1;color:var(--deep2)}
+:root[data-theme=dark] .inc b{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .inc b{color:var(--lime)}}
+.inc span{font-size:14px;color:var(--mute)}
+</style>
+<section id="booth" class="band">
+  <div class="wrap">
+    <div class="cat"><i style="background:var(--orange)"></i>Booth set up</div>
+    <div class="sh"><div><h2>Mockup by Jan 11, GES orders paid by Feb 9</h2><p>Included in the space: 8 ft back drape and 3 ft side drapes only — no carpet, table or power. Booth graphics are being redesigned for four flavours.</p></div></div>
+    <div class="inc">
+      <div><b>8 ft 3 in</b><span>max height at back and sides</span></div>
+      <div><b>4 ft</b><span>max height in the front 5 ft</span></div>
+      <div><b>10 A · 1000 W</b><span>2026 outlet, 120 V</span></div>
+      <div><b>3 ft</b><span>sampling table set back from aisle</span></div>
+    </div>
+    <div class="cols">
+      <div><div class="card" data-ck="graphics"></div><div class="card" data-ck="test"></div></div>
+      <div>
+        <div class="card" data-ck="rent"></div>
+        <div class="fact" style="margin-top:14px"><h3>Booth rules</h3><ul id="bRules"></ul></div>
+        <div class="card"><h3>Ordering &amp; suppliers</h3><div class="lk">
+          <a href="https://ordering.ges.com/022601903/ExhibitorResources">GES ordering</a>
+          <a href="https://rttdisplays.com/">rttdisplays.com</a>
+          <a href="https://tablecoversnow.com/">tablecoversnow.com</a>
+          <a href="https://ubmamg.formstack.com/forms/booth_rules_and_regulations_npew27">Booth Rules</a>
+        </div><p style="margin:12px 0 0;font-size:15px;color:var(--mute)">Booth designs (Drive), sell sheets + business cards (Figma), the Where to Order sheet and the kit inventory with photos are linked from the Notion page.</p></div>
+        <div class="card"><h3>Linked tasks</h3><div class="tasks" data-tk="booth"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ship{background:var(--brown);color:#fff6ef}
+.ship .card{color:var(--ink)}
+.ship .sh p{color:#f3dccd}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0;margin-bottom:24px;border-radius:16px;overflow:hidden}
+.steps div{background:#ffffff14;padding:16px;border-right:1px solid #ffffff22}
+.steps b{display:block;font-size:22px;font-weight:800}
+.steps span{font-size:14px;color:#f3dccd}
+</style>
+<section id="shipping" class="band ship">
+  <div class="wrap">
+    <div class="cat" style="color:#f3dccd"><i style="background:#ffd2b3"></i>Shipping</div>
+    <div class="sh"><div><h2>One dry pallet to the GES warehouse</h2><p>No cold chain. GES bills handling by weight on top of freight (estimate about 1,300 lb, Artem). Warehouse closed Mon Feb 15; carriers check in by 2 PM.</p></div></div>
+    <div class="steps">
+      <div><b>Feb 4</b><span>Advance warehouse opens</span></div>
+      <div><b>Feb 17</b><span>Our freight ships</span></div>
+      <div><b>Feb 24</b><span>At GES by 3:30 PM, no surcharge</span></div>
+      <div><b>Mar 5</b><span>Pack-out from 2 PM</span></div>
+      <div><b>Mar 8</b><span>Everything out by 5 PM</span></div>
+    </div>
+    <div class="cols">
+      <div class="card" data-ck="ship"></div>
+      <div>
+        <div class="card"><h3>Links</h3><div class="lk"><a href="https://ordering.ges.com/022601903/targetmaps">Target floorplan (move-in slot)</a><a href="https://ordering.ges.com/022601903/prePrint">Outbound labels</a></div></div>
+        <div class="card"><h3>Linked tasks</h3><div class="tasks" data-tk="ship"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin-bottom:22px}
+.ctc{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--bg)}
+.ctc h3{font-size:17px}
+.ctc p{margin:4px 0 10px;color:var(--mute);font-size:14.5px}
+.ctc .v{font-weight:700;overflow-wrap:anywhere;font-size:15px}
+.cp{margin-top:10px;height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-weight:600;cursor:pointer;font-size:14px}
+</style>
+<section id="onsite" class="band alt">
+  <div class="wrap">
+    <div class="cat"><i style="background:var(--grey)"></i>On site, contacts &amp; links</div>
+    <div class="sh"><div><h2>Who to call, and what to check before flying</h2><p>Booth staffed at all times, leads captured by store name, no packing before Friday 2 PM.</p></div></div>
+    <div class="ct" id="ctG"></div>
+    <div class="cols">
+      <div><div class="card" data-ck="final"></div><div class="card" data-ck="during"></div></div>
+      <div class="card"><h3>Main links</h3><div class="lk">
+        <a href="https://exhibitor.expowest.com/ew27/Public/e_login.aspx">Exhibitor Portal</a>
+        <a href="https://ordering.ges.com/022601903/welcome1">GES exhibitor kit</a>
+        <a href="https://ubmamg.formstack.com/forms/booth_rules_and_regulations_npew27">Booth Rules</a>
+        <a href="https://ubmamg.formstack.com/forms/show_and_building_rules_regulations_25_copy">Show &amp; Building Rules</a>
+        <a href="https://exhibitor.expowest.com/ew27/Public/eventmap.aspx">Floorplan</a>
+        <a href="https://app.notion.com/p/Expo-West-2027-42b907c0f2b2812c900bc5053a48f4fb">Source page in Notion</a>
+      </div><p style="margin:12px 0 0;font-size:15px;color:var(--mute)">The 2026 Expense Report and all other contacts are at the bottom of the EXPO WEST 2027 page in Notion.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px}
+.tc{display:flex;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--bg)}
+.tc .no{font-weight:800;color:var(--mute);font-variant-numeric:tabular-nums;width:26px}
+.tc .c{margin-left:auto;font-size:12.5px;font-weight:700;color:var(--mute);white-space:nowrap}
+.tc.dn{opacity:.6}
+</style>
+<section id="tasks" class="band">
+  <div class="wrap">
+    <div class="sh">
+      <div><h2>All 27 Notion sub-tasks</h2><p>Red and blue markers are carried over from the Notion task list; green means done.</p></div>
+      <div class="chips" role="group" aria-label="Filter tasks" id="tf"></div>
+    </div>
+    <div class="tgrid" id="tg"></div>
+  </div>
+</section>
+
+<style>
+.notes{background:var(--deep);color:#e5f0ea}
+.notes h2{color:#fff}
+.nl{columns:2 340px;column-gap:36px;padding:0;margin:22px 0 0;list-style:none}
+.nl li{break-inside:avoid;padding:12px 0;border-top:1px solid #ffffff22;font-size:16px}
+.nl b{color:var(--lime)}
+footer{background:#0a2a20;color:#9fbfb2;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer button{height:44px;padding:0 16px;border-radius:999px;border:1px solid #ffffff33;background:transparent;color:#e5f0ea;cursor:pointer;font-weight:600}
+mark{background:var(--lime);color:#10231d;border-radius:3px}
+.hide{display:none!important}
+</style>
+<section id="notes" class="band notes">
+  <div class="wrap">
+    <h2>Call notes: Jay Yager, Dec 3 2026</h2>
+    <ul class="nl" id="nl"></ul>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>Built from the Notion page "Expo West 2027" as of Dec 22, 2026. Ticks are saved in this browser only; Notion stays the source of truth.</span>
+    <button id="reset" type="button">Reset ticks to Notion</button>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const D=(m,d,y=2027)=>new Date(y,m-1,d);
+const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const fmt=d=>d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:d.getFullYear()!==2027?'numeric':undefined});
+const days=d=>Math.round((d-today)/864e5);
+
+const decisions=[
+ ['Who is on the team?','Only Jay and Loren are confirmed. Victoria, Mariia and Regina have visas pending; Ivan and Anton are not confirmed. Badges, t-shirts and hotels all wait on this.','Anton'],
+ ['Sample split','One pallet is decided (5,184 shots). Recommended: Gut+Calm at 1.5× the other flavours; Jay prefers 2×. Needs the GES handling estimate (Artem) and sign-off.','Anton'],
+ ['Counter or 6 ft table?','Which one is the sampling station. Both probably won\'t fit with the high-top and stools. Needed before the booth mockup.','Before Jan 11 mockup'],
+ ['Cooler: keep or drop?','For taste only — all product is shelf-stable. It takes floor space and power.','Open'],
+ ['Carpet','GES and the Booth Regs say flooring isn\'t mandatory; the Show & Building Regs say Show Management provides it.','Confirm with Collin or GES'],
+ ['Sneeze guard for sealed 2 oz shots?','Required for open 16 oz pours; unconfirmed for sealed shots.','Ask Collin or GES'],
+ ['Lead retrieval','Rent a Maritz scanner, or use our own tablet form?','Anton (budget)']];
+$('#decGrid').innerHTML=decisions.map(([h,p,o])=>`<article class="dcard item"><h3>${h}</h3><p>${p}</p><div class="own">→ ${o}</div></article>`).join('');
+
+const tl=[
+ ['Before the show',[
+  [D(12,8,2026),'NEXTY samples delivered',1],[D(12,21,2026),'GES card authorization submitted',1],[D(12,21,2026),'Insurance certificate issued',1],[D(12,21,2026),'Booth Approval Form submitted with booth diagram',1],
+  [D(1,1),'Badge price break — assign badges; extras go from $795 to $895'],[D(1,8),'Final team and t-shirt sizes · digital sell sheet for Beacon · test build + photos'],[D(1,11),'Booth mockup ready'],[D(1,15),'T-shirt artwork approved'],[D(1,22),'Booth graphics print-ready · t-shirts ordered · shelf sleeve redesigned'],[D(1,28),'Written notice to GES, only if we use an outside booth builder'],[D(1,29),'Sell sheets and business cards print-ready'],[D(2,6),'GES Flooring+ / Furnishings+ packages, only if we choose a package'],[D(2,9),'GES discount deadline: orders + payment. Same day: Freight Questionnaire, booth ID sign, electrical layout, outbound labels, hand-washing kit'],[D(2,12),'Print and t-shirts at our warehouse']]],
+ ['Freight and show week',[
+  [D(2,4),'GES advance warehouse opens — nothing accepted earlier'],[D(2,17),'Our freight ships'],[D(2,20),'Last day to cancel GES orders for a full refund'],[D(2,24),'Freight at GES warehouse by 3:30 PM, no surcharge'],[D(2,27),'Setup opens 1–5 PM · last day to cancel Jay\'s hotel free',0,1],[D(3,2),'Our setup day, 8 AM–5 PM · Jay and Loren arrive',0,1],[D(3,3),'Final setup 7–9 AM · show opens 10 AM',0,1],[D(3,4),'Buyer-only hour, 9–10 AM',0,1],[D(3,5),'Show closes 2 PM, pack-out starts',0,1],[D(3,8),'Everything out by 5 PM',0,1]]]];
+let tf='all';
+const drawTL=()=>{$('#tl').innerHTML=tl.map(([g,rows])=>{const r=rows.filter(x=>tf==='all'||(tf==='open'&&!x[2])||(tf==='week'&&x[3])).sort((a,b)=>a[0]-b[0]);if(!r.length)return'';return`<div class="tg">${g}</div>`+r.map(([d,t,done])=>{const n=days(d);let c='',tag;if(done){c='done past';tag='<span class="tag done">Done</span>'}else if(n<0){c='past';tag='<span class="tag late">Overdue?</span>'}else if(n<=14){c='soon';tag=`<span class="tag soon">${n===0?'Today':n===1?'Tomorrow':'In '+n+' days'}</span>`}else tag=`<span class="tag up">In ${n} days</span>`;return`<div class="tr item ${c}"><span class="d">${fmt(d)}</span><span>${t}</span>${tag}</div>`}).join('')}).join('');hl()};
+$$('[data-tf]').forEach(b=>b.addEventListener('click',()=>{tf=b.dataset.tf;$$('[data-tf]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawTL()}));
+
+const ck={
+ paper:['Checklist',[['Booth paid',1],['Contact profile verified (Ivan)',1],['NEXTY Awards: 2 entries submitted, samples delivered',1],['GES credit card authorization',1],['Insurance certificate (COI) issued',1],['Printed COI packed for the booth'],['Booth Approval Form submitted',1],['Show Site Contact Form: on-site cell + email'],['Beacon Returning Exhibitor Form (link emailed to the booth contact)'],['Bitte products + sell sheet uploaded to Beacon'],['Sustainability Survey (in the GES kit)'],['Freight Service Questionnaire',0,D(2,9)],['Electrical layout',0,D(2,9)],['Hosted Events Form — only if we run anything beyond normal sampling']]],
+ team:['Team checklist',[['Jay\'s hotel booked',1],['Loren\'s flight and hotel booked',1],['Final team list confirmed with Anton'],['Badges assigned in the Exhibitor Portal',0,D(1,1)],['Extra badges bought, if needed',0,D(1,1)],['T-shirt stock counted by size (Artem; was due Dec 19)'],['T-shirt sizes collected',0,D(1,8)],['T-shirts ordered, 2 per person suggested',0,D(1,22)],['Jay\'s flight booked, arriving by Tue Mar 2'],['Payment card updated on Loren\'s Hilton booking before Mar 2'],['Confirmations sent to Loren and Nicoleta'],['Loren\'s fee hours agreed and per diem card issued'],['Hotels and flights for anyone else who joins'],['Company cards and Expensify set up'],['Promoter brief sent'],['Dinner reservations (ask Anton)'],['Shared folder with all confirmations']]],
+ product:['Product',[['Split signed off by Anton'],['⚠ Soursop and Liver Health produced in time for freight (launch still TBD, Jan–Feb)'],['GES material handling estimate, about 1,300 lb (Artem)'],['GES dry storage with daily access ordered'],['Cases labelled by flavour on the outside']]],
+ tools:['Sampling tools',[['Cups for 16 oz pours: compostable, no plastic or Styrofoam'],['Napkins'],['Serving tray or riser'],['4 ingredient + allergen signs, one per flavour'],['Trash can + bags'],['Ice, only if we keep the cooler']]],
+ health:['Health kit',[['Hand-washing kit from GES',0,D(2,9)],['Gloves'],['Hair / beard nets and face coverings for open samples'],['Sneeze guard for the 16 oz pours'],['Hand sanitizer, as an extra only']]],
+ graphics:['Graphics and print',[['Booth mockup, front + top view',0,D(1,11)],['Shelf tower sleeve redesigned for 4 flavours',0,D(1,22)],['Backwall: reuse as is, or redesign (Victoria)'],['Sell sheet, digital',0,D(1,8)],['Sell sheet, print',0,D(1,29)],['Business cards for Jay',0,D(1,29)],['General business cards: count stock, reprint if low']]],
+ test:['Our kit — test build + photos by Jan 8 (Artem)',[['Backwall 8×8 ft, check skin for creases'],['Shelf tower'],['Terracotta counter'],['6 ft table + cream cover'],['2 spotlights + spare bulbs'],['3 acrylic holders'],['Extension cord / power strip'],['Knives, scissors, stapler, tape, stretch film']]],
+ rent:['Rent from GES, paid by Feb 9',[['Round white high-top, 24–36 in'],['3 white high stools'],['Electrical outlet (2026: 10 A, 1000 W, 120 V)'],['Carpet + extra-thick padding — ⚠ confirm the rule first'],['Cooler — ⚠ if we keep it'],['Setup labour'],['Booth ID sign, 11×17'],['Porter service / cleaning (GES recommends it for sampling booths)']]],
+ ship:['Checklist (Artem)',[['GES shipping labels received (were not live yet)'],['Our move-in slot checked on the target floorplan'],['Pallet build and height limit confirmed'],['Freight shipped',0,D(2,17)],['Tracking numbers logged'],['Arrival at GES confirmed',0,D(2,24)],['Outbound labels ordered',0,D(2,9)],['Return carrier booked'],['Leftover product: donate at the GES desk']]],
+ final:['Final check before we fly',[['Freight arrival confirmed'],['All GES and supplier confirmations saved'],['Badges issued to everyone'],['Printed COI packed'],['Meeting schedule from the broker shared']]],
+ during:['During and after',[['Booth staffed at all times'],['Leads captured by store name'],['No packing before Fri Mar 5, 2 PM'],['Follow-ups sent within a week'],['Spend reconciled and debrief written']]]};
+const KEY='ew27-checks-v1';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const isOn=(id,def)=>id in saved?saved[id]:!!def;
+const drawCK=()=>{$$('[data-ck]').forEach(el=>{const k=el.dataset.ck,[title,items]=ck[k];el.innerHTML=`<div class="ckh"><h3 style="margin:0">${title}</h3><small></small></div><div class="bar"><i></i></div><ul class="ck">${items.map(([t,def,due],i)=>{const id=k+i;return`<li class="item"><label><input type="checkbox" id="c-${id}" data-id="${id}" ${isOn(id,def)?'checked':''}><span>${t}${due?`<span class="due">${due.toLocaleDateString('en-US',{month:'short',day:'numeric'})}</span>`:''}</span></label></li>`}).join('')}</ul>`});prog()};
+const prog=()=>{let a=0,d=0;$$('[data-ck]').forEach(el=>{const b=el.querySelectorAll('input'),c=el.querySelectorAll('input:checked').length;a+=b.length;d+=c;el.querySelector('small').textContent=`${c} of ${b.length}`;el.querySelector('.bar i').style.width=(c/b.length*100)+'%'});$('#pAll').style.width=(d/a*100)+'%';$('#pAllL').textContent=`${d} of ${a} checklist items done across all sections`};
+document.addEventListener('change',e=>{const id=e.target.dataset?.id;if(!id)return;saved[id]=e.target.checked;try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(x){}prog()});
+$('#reset').addEventListener('click',()=>{saved={};try{localStorage.removeItem(KEY)}catch(x){}drawCK();hl()});
+
+const team=[['Jay Yager','Director of Sales','ok','To assign','L','Residence Inn, Mar 2–6','Jay books, then we reimburse'],['Loren Presley','Promoter','ok','To assign','Size?','SunCoast Park (Hilton), Mar 2–5','Delta: lands Mar 2, 6:31 PM; leaves Mar 5, 5:59 PM'],['Victoria Maslennikova','Bitte product owner','vi','—','Size?','—','—'],['Mariia Ilina','Coordination','vi','—','Size?','—','—'],['Regina','Brand manager','vi','—','Size?','—','—'],['Anton Kiselevsky','Partner, budget','tc','—','Size?','Local','Local'],['Ivan Tsvilik','Booking contact','tc','—','Size?','—','—']];
+const stl={ok:'Confirmed',vi:'Visa pending',tc:'To confirm'};
+$('#teamT tbody').innerHTML=team.map(r=>`<tr class="item"><td><b>${r[0]}</b></td><td>${r[1]}</td><td><span class="st ${r[2]}">${stl[r[2]]}</span></td><td>${r[3]}</td><td>${r[4]}</td><td>${r[5]}</td><td>${r[6]}</td></tr>`).join('');
+
+const samp=[['Gut+Calm',1728,48,18,3,'var(--green)'],['Immune+Energy',1152,32,12,2,'var(--orange)'],['Soursop (new)',1152,32,12,2,'#7fb83a'],['Liver Health (new)',1152,32,12,2,'var(--brown)']];
+$('#sbars').innerHTML=samp.map(s=>`<div class="sb"><span>${s[0]}</span><div class="t"><i style="width:${s[1]/1728*100}%;background:${s[5]}"></i></div><b>${s[1].toLocaleString()}</b></div>`).join('');
+$('#sampT').innerHTML=samp.map(s=>`<tr><td>${s[0]}</td><td>${s[1].toLocaleString()}</td><td>${s[2]}</td><td>${s[3]}</td><td>${s[4]}</td></tr>`).join('');
+$('#sRules').innerHTML=['Max 8 oz per pour','Full-size bottles only sealed, in original packaging','Only products Bitte makes or distributes','Name + ingredients shown for every sample','Hand-washing kit is required; sanitizer alone does not comply','Open samples need a sneeze guard; no self-service','Table at least 3 ft inside the booth','Only one day\'s stock in the booth, nothing behind the drape','No sampling in the aisle','Leftovers can go to the food bank; labels at the GES desk'].map(t=>`<li class="item">${t}</li>`).join('');
+$('#bRules').innerHTML=['Included: 8 ft back drape, 3 ft side drape. No carpet, table or power','Front 5 ft: nothing over 4 ft tall','Back and sides: max 8 ft 3 in','Leave about 12 in free at the rear','No logo on a side facing a neighbour','No hanging signs, tents, foam core or price signs','Décor such as faux plants needs a flame-retardant certificate'].map(t=>`<li class="item">${t}</li>`).join('');
+
+const cts=[['Collin Steele','Our Expo West account manager','Csteele@newhope.com · +1 212 951 6742'],['GES','Orders, handling, shipping','(800) 801-7648'],['Booth Approvals','Approval form','boothapprovals@informa.com'],['Beacon','Product listing','AudienceSuccessTeam@NewHope.com'],['Maritz','Lead scanners, badges','(877) 623-3487'],['onPeak','Official housing partner','npewesthousing@onpeaksupport.com']];
+$('#ctG').innerHTML=cts.map((c,i)=>`<div class="ctc item"><h3>${c[0]}</h3><p>${c[1]}</p><div class="v">${c[2]}</div><button class="cp" type="button" data-cp="${i}">Copy</button></div>`).join('');
+$('#ctG').addEventListener('click',async e=>{const b=e.target.closest('[data-cp]');if(!b)return;try{await navigator.clipboard.writeText(cts[b.dataset.cp][2]);b.textContent='Copied'}catch(x){b.textContent='Select text to copy'}setTimeout(()=>b.textContent='Copy',1600)});
+
+const T=[[1,'Confirm NEXTY product delivered by Dec 8','d','paper'],[2,'Get Contact Profile verified (Ivan) so badges can be assigned','d','paper'],[3,'Confirm booth team, headcount and visas','b','team'],[4,'Confirm promoter (SproutsCon Nashville promoter), brief, travel and hotel','b','team'],[5,'Assign badges and buy extra badges before price break','r','team'],[6,'Company cards (retail + business trips) and Expensify set up','r','team'],[7,'Redesign booth graphics for four flavours','b','booth'],[8,'Booth set up','r','booth paper'],[9,'Beacon form, Beacon product upload and lead retrieval decision','r','paper'],[10,'Lock sample volumes and flavour split','b','samples'],[11,'New sell sheets with new flavours','b','booth'],[12,'Business cards for Jay','b','booth'],[13,'Merch t-shirts: check stock sizes, order more','r','team'],[14,'Insurance certificate and GES forms','b','paper'],[15,'Health compliance kit: hand-washing kit, gloves, sneeze guard check','r','samples'],[16,'Order show carpet with extra-thick padding','r','booth'],[17,'Order electrical outlet + bring power strip','r','booth'],[18,'Order furniture: round white high-top + 3 white high stools','r','booth'],[19,'Rent cooler and order ice','r','samples'],[20,'Book paid booth setup labour','r','booth'],[21,'Book hotel and travel for the team','','team'],[22,'Ask Anton about team dinner reservations','','team'],[23,'Booth kit inventory check','','booth'],[24,'Freight to advance warehouse and return / donation plan','','ship'],[25,'Shared confirmations folder for Jay, Anton and Victoria','','team'],[26,'Final pre-show check','','ship'],[27,'GES credit card authorization submitted','d','paper']];
+const catN={paper:'Paperwork',team:'Team',samples:'Samples',booth:'Booth',ship:'Shipping'};
+$$('[data-tk]').forEach(el=>{el.innerHTML=T.filter(t=>t[3].split(' ').includes(el.dataset.tk)).map(t=>`<div class="task item"><span class="mk ${t[2]}"></span><span class="no">${String(t[0]).padStart(2,'0')}</span><span>${t[1]}</span></div>`).join('')});
+let tk='all';
+$('#tf').innerHTML=[['all','All'],['open','Open'],...Object.entries(catN)].map(([k,v])=>`<button class="chip" data-tk2="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+const drawT=()=>{$('#tg').innerHTML=T.filter(t=>tk==='all'||(tk==='open'&&t[2]!=='d')||t[3].split(' ').includes(tk)).map(t=>`<div class="tc item ${t[2]==='d'?'dn':''}"><span class="mk ${t[2]}"></span><span class="no">${String(t[0]).padStart(2,'0')}</span><span>${t[1]}</span><span class="c">${catN[t[3].split(' ')[0]]}</span></div>`).join('');hl()};
+$('#tf').addEventListener('click',e=>{const b=e.target.closest('[data-tk2]');if(!b)return;tk=b.dataset.tk2;$$('[data-tk2]').forEach(x=>x.setAttribute('aria-pressed',x===b));drawT()});
+
+const notes=[['Booth','#4080, Hall D, back of the hall, corner.'],['Setup','Paid setup labour preferred over self-setup. Jay will be on site on setup day to check samples, literature and booth.'],['Dates','Jay said Thu–Sat with setup Wednesday. The show is actually Wed Mar 3 – Fri Mar 5, so setup is Tue Mar 2. Jay\'s hotel is booked from Mar 2.'],['Flooring','From the show (shared warehouse with True Sea Moss), extra-thick padding.'],['Design','Booth redesigned for four flavours.'],['Samples','Gut+Calm as the lead quantity, the other three at ~50% of it, to avoid shipping leftovers back.'],['Furniture','One round white high-top (24–36 in) + 3 white high stools (2 at the meeting table, 1 for the sampler to rest). Front table not for meetings.'],['Meetings','Broker will book buyer appointments at the booth; the high-top is the meeting spot.'],['Print','New sell sheets with the new flavours (designers involved). Business cards for Jay.'],['Promoter','The Nashville promoter from SproutsCon (Anton\'s pick). Agency promoters forget training and can\'t run the booth alone.'],['Staffing','Working the booth and attending the show are different; only 2–3 people in the booth at once.'],['T-shirts','Some stock at the warehouse, mostly XL / oversized. Jay wears L.'],['Cooler','Chilled product: rent one from the show, order ice.'],['Electrical','One outlet + power strip is enough.'],['Dinners','Need reservations well ahead; ask Anton.'],['Cards','Approved: retail card (Mariia) + business-trips card (Jay). Expensify requested. Jay estimates ~$5,000 for his own trip.'],['Backup','One shared folder of all confirmations for Jay, Anton and Victoria, in case of flight delays or Mariia not attending. Jay can run the booth if needed.'],['Travel','Jay\'s hotel is booked. Jay books his own flight (reimbursed). Anton is local. Promoter was to share a room with Mariia — see coverage gaps.']];
+$('#nl').innerHTML=notes.map(([b,t])=>`<li class="item"><b>${b}.</b> ${t}</li>`).join('');
+
+// countdown + next deadline
+const open=new Date(Date.UTC(2027,2,3,18,0));
+const tick=()=>{const ms=open-new Date();$('#cdD').textContent=ms>0?Math.floor(ms/864e5):0;$('#cdH').textContent=ms>0?Math.floor(ms/36e5)%24:0};tick();setInterval(tick,6e4);
+const nx=tl.flatMap(g=>g[1]).filter(x=>!x[2]&&days(x[0])>=0).sort((a,b)=>a[0]-b[0])[0];
+if(nx){const n=days(nx[0]);$('#cdN').textContent=n+'d';$('#nextTxt').textContent=`${fmt(nx[0])} — ${nx[1]}`}
+
+// search
+let q='';
+function hl(){const items=$$('.item');let n=0;items.forEach(el=>{const m=!q||el.textContent.toLowerCase().includes(q);el.classList.toggle('hide',!m);if(m&&q)n++});const h=$('#hits');h.style.display=q?'block':'none';h.textContent=q?`${n} match${n===1?'':'es'} for “${q}” — sections show only matching items`:''}
+$('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();hl()});
+
+// active nav
+const secs=$$('section[id]'),links=$$('#navl a');
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>io.observe(s));
+
+addEventListener('claude:export',e=>e.detail.setRows('#tg',T.map(t=>({Task:String(t[0]).padStart(2,'0')+' · '+t[1],Area:catN[t[3].split(' ')[0]],Done:t[2]==='d'?'Yes':'No'}))));
+drawTL();drawCK();drawT();
+}
+</script>
+</body>
+</html>
